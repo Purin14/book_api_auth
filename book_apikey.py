@@ -21,6 +21,7 @@ app.config['CORS_HEADERS']='Content-Type'
 # Replace 'your_api_key' with your actual API key
 API_KEY = '123456ABCD'
 
+
 # API key authentication decorator
 def require_api_key(func):
     @wraps(func)

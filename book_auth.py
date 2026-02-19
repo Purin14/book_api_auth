@@ -74,6 +74,7 @@ def update_book(book_id):
     else:
         return jsonify({"error": "Book not found"}), 404
    
+   
 # Delete operation
 @app.route('/books/<int:book_id>', methods=['DELETE'])
 @cross_origin()

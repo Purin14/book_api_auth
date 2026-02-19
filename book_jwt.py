@@ -33,6 +33,7 @@ def login():
     username = data.get('username', None)
     password = data.get('password', None)
 
+
     # In a real-world scenario, you would check the credentials against a database
     if username == 'user' and password == 'pass':
         access_token = create_access_token(identity=username)
